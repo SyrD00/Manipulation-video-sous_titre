@@ -1,6 +1,6 @@
 param (
-    [string]$InputFolder = "C:\Users\babak\Downloads\SDP",
-    [string]$OutputFolder = "C:\Users\babak\Downloads\SDP\Vitesse_Modifiee",
+    [string]$InputFolder = "C:\Users\babak\Downloads\Black Clover\9_16\7\BCS2EP7_segments",
+    [string]$OutputFolder = "C:\Users\babak\Downloads\Black Clover\9_16\7\BCS2EP7_segments\Vitesse_Modifiee",
     [double]$Vitesse = 1.06,
     
     # [OPTIMISATION 1] On passe à 6 vidéos en même temps pour saturer la carte graphique

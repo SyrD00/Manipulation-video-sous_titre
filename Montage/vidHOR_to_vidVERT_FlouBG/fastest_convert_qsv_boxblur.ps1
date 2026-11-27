@@ -4,10 +4,10 @@
 
 # 1. CONFIGURATION DES DOSSIERS ET PARAMÈTRES
 
-$dossierVideos = "C:\Users\babak\Downloads\Precure\SDP35_segments\R" 
+$dossierVideos = "C:\Users\babak\Downloads\Precure\42" 
 
 # [NOUVEAU] DOSSIER DE SORTIE : Là où les vidéos terminées seront sauvegardées
-$dossierSortie = "C:\Users\babak\Downloads\Precure\SDP35_segments\R\9_16"
+$dossierSortie = "C:\Users\babak\Downloads\Precure\42\9_16"
 
 
 # ==============================================================================
